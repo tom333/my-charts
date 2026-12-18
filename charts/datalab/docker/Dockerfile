@@ -1,4 +1,4 @@
-ARG MLFLOW_VERSION=v3.18.1
+ARG MLFLOW_VERSION=v3.18.2
 
 FROM ghcr.io/mlflow/mlflow:${MLFLOW_VERSION}
 
